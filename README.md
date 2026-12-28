@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" width="128" height="128" alt="软糖API导航 Logo">
+</p>
+
 # 软糖API导航：2026-12-28 页面核验，212 个 AI 大模型 API 中转站导航，按可试吃 / 可签到 / 价格对比筛选
 
 官网导航站：https://api-nav.pages.dev
